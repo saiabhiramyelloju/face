@@ -1,0 +1,129 @@
+body{
+    background-color: bisque;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    padding: 100px;
+}
+
+.hair{
+    border: 1px solid black;
+    height: 20px;
+    width: 157px;
+    border-radius: 100px 100px 0px 0px;
+    background-color: black;
+}
+
+.face{
+    border: 1px solid black;
+    height: 12pc;
+    width: 10pc;
+    border-radius: 50px 50px 40px 40px;
+    background-color: lightsalmon;
+}
+
+.eyebrow1{
+    border: 1px solid black;
+    height: 6px;
+    width: 20px;
+    display: inline-block;
+    align-items: center;
+    margin-left: 28px;
+    margin-top: 30px;
+    border-radius: 30px 0px 0px 0px;
+    background-color: black;
+}
+
+.eyebrow2{
+    border: 1px solid black;
+    height: 6px;
+    width: 20px;
+    display: inline-block;
+    align-items: center;
+    margin-left: 65px;
+    margin-top: 30px;
+    border-radius: 0px 30px 0px 0px;
+    background-color: black;
+}
+
+.eye1{
+    border: 1px solid black;
+    border-radius: 10px;
+    height: 10px;
+    width: 11px;
+    display: inline-block;
+    align-items: center;
+    justify-content: center;
+    margin-left: 35px;
+    background-color: black;
+}
+
+
+.eye2{
+    border: 1px solid black;
+    border-radius: 10px;
+    height: 10px;
+    width: 11px;
+    display: inline-block;
+    align-items: center;
+    justify-content: center;
+    margin-left: 70px;
+    background-color: black;
+}
+
+.ear1{
+    border: 1px solid black;
+    height: 25px;
+    width: 1%;
+    border-radius: 4px 0px 0px 5px;
+}
+
+.ear2{
+    border: 1px solid black;
+    height: 25px;
+    width: 1%;
+    border-radius: 0px 4px 5px 0px;
+}
+
+.nose{
+    border: 1px solid black;
+    display: flex;
+    margin-left: 50%;
+    align-items: center;
+    justify-content: center;
+    height: 45px;
+    width: 5%;
+    background-color: grey;
+    border-radius: 2px 2px 5px 5px;
+}
+
+.mouth{
+    border: 2px solid black;
+    height: 20px;
+    width: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 25px;
+    margin-left: 34%;
+    border-radius: 5px 5px 10px 10px;
+}
+
+.teeth1{
+    display: block;
+    height: 5px;
+    width: 15px;
+    margin-top: 16px;
+    border-radius: 5px;
+    background-color: white;
+}
+
+.teeth2{
+    display: block;
+    height: 5px;
+    width: 15px;
+    margin-bottom: 16px;
+    border-radius: 5px;
+    background-color: white;
+}
